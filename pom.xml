@@ -49,6 +49,7 @@
     <aem.sdk.api>2026.11.29643.20261114T000343Z-261000</aem.sdk.api>
     <aemanalyser.version>1.6.6</aemanalyser.version>
     <componentGroupName>Purina DAM</componentGroupName>
+    <acs.aem.commons.version>6.17.6</acs.aem.commons.version>
   </properties>
   <build>
     <plugins>
